@@ -3,8 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function HomeScreen() {
   return (
     <View style={styles.container}>
-      {/* CHANGE THIS TEXT TO YOUR DETAILS */}
-      <Text style={styles.text}>Tristan Jacob Robin, 2, 2A</Text>
+    <Text style={styles.text}>Tristan Jacob Robin, 2nd year, 2A</Text>
     </View>
   );
 }
@@ -12,7 +11,7 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#000000', // Black background
+    backgroundColor: 'black', 
     alignItems: 'center',
     justifyContent: 'center',
   },
